@@ -1,6 +1,6 @@
 # Digital Clock
 
-A simple digital clock built with HTML, CSS, and JavaScript. It displays your current local time down to the millisecond (`HH:MM:SS.mmm`) with smooth screen updates and an easy-to-read high-contrast purple and yellow colour scheme.
+A simple digital clock built with HTML, CSS, and JavaScript. It displays your current local time down to the millisecond (`HH:MM:SS.mm`) with smooth screen updates and an easy-to-read high-contrast purple and yellow colour scheme.
 
 ## Features
 
